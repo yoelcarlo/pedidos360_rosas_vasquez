@@ -6,6 +6,7 @@ import '@aws-amplify/ui-react/styles.css';
 import awsConfig from './aws-exports';
 import { ProtectedRoute } from './components/ProtectedRoute';
 import { apiFetch } from './apiFetch';
+import StreamingPanel from "./components/StreamingPanel";
 
 Amplify.configure(awsConfig);
 
@@ -34,6 +35,7 @@ const Inicio = () => {
   };
 
   return (
+    <div>
     <div style={{ display: 'grid', gridTemplateColumns: '380px 1fr', gap: '24px', alignItems: 'start' }}>
       {/* Formulario */}
       <div style={{ background: '#ffffff', padding: '28px', borderRadius: '16px', boxShadow: '0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05)', border: '1px solid #f0f2f5' }}>
@@ -111,6 +113,8 @@ const Inicio = () => {
           </ul>
         )}
       </div>
+    </div>
+    <StreamingPanel />
     </div>
   );
 };
